@@ -1,6 +1,6 @@
 # Basics
 ### Installation
-- From GitHub
+- [[From GitHub|Installation-from-Github]]
 - Using Obtanium
 ### Usage
 Messages
