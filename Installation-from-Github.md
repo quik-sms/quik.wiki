@@ -1,5 +1,5 @@
 ## Installing Quik from Github
-To install this application from GitHub, Please follow these steps:
+To install Quik from GitHub, Please follow these steps:
 
 1. Navigate to the home page of this project, and scroll down until you see a button that says "Get it on GitHub". Click this button to be taken to the releases page.  
 ![get-it-on-github-button-example-image](https://github.com/user-attachments/assets/f70a3bfc-3231-4405-8044-b426bdf87127)  
