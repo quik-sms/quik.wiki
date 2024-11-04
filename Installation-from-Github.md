@@ -1,7 +1,20 @@
+## Installing Quik from Github
 To install this application from GitHub, Please follow these steps:
 
 1. Navigate to the home page of this project, and scroll down until you see a button that says "Get it on GitHub". Click this button to be taken to the releases page.  
-![image](https://github.com/user-attachments/assets/f70a3bfc-3231-4405-8044-b426bdf87127)
-2. Look through the releases to find the one with the "Latest" label.  
-![image](https://github.com/user-attachments/assets/3b0adbe8-2417-4264-ba34-a9e886f6ae3a)  
-Under this release, you will find a link to a file with a '.apk' file extension. Click on this link to download the file, and wait for the download to complete.
+![get-it-on-github-button-example-image](https://github.com/user-attachments/assets/f70a3bfc-3231-4405-8044-b426bdf87127)  
+
+2. Look through the releases to find the one with the "Latest" label. ![latest-label-example-image](https://github.com/user-attachments/assets/3b0adbe8-2417-4264-ba34-a9e886f6ae3a)  
+Under this release, you will find a link to a file with a '.apk' file extension. Tap on this link to download the file, and wait for the download to complete.  
+
+3. Open the file. If your web browser is not permitted to install applications, you will get a system dialog that tells you so.
+![install-from-unknown-sources-not-permitted-dialog-example-image](https://github.com/user-attachments/assets/6c0e5e5a-b214-4dfe-a1ae-464a26ac8583)  
+If you see this, tap the settings link in the dialog to be taken to the settings page for the app. Flip the switch to allow your browser to install applications.
+~Continue to Initial Setup~ Under construction, please check back soon!
+## Updating Quik from GitHub
+To keep Quik up to date and make use of the latest features, you will need to manually and periodically check the releases page here on GitHub, and if a new version is available, install it using the above steps. 
+
+4. Once the switch is flipped (or immediately upon opening the file) you will be presented with a system dialog asking if you wish to install Quik. Tap on 'Yes' or 'Install', whichever is present. Quik should now install, and will shortly be ready for your first run of the app.
+
+
+
