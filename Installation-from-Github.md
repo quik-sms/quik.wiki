@@ -10,11 +10,11 @@ Under this release, you will find a link to a file with a '.apk' file extension.
 3. Open the file. If your web browser is not permitted to install applications, you will get a system dialog that tells you so.
 ![install-from-unknown-sources-not-permitted-dialog-example-image](https://github.com/user-attachments/assets/6c0e5e5a-b214-4dfe-a1ae-464a26ac8583)  
 If you see this, tap the settings link in the dialog to be taken to the settings page for the app. Flip the switch to allow your browser to install applications.
+
+4. Once the switch is flipped (or immediately upon opening the file) you will be presented with a system dialog asking if you wish to install Quik. Tap on 'Yes' or 'Install', whichever is present. Quik should now install, and will shortly be ready for your first run of the app.  
+  
 ~Continue to Initial Setup~ Under construction, please check back soon!
 ## Updating Quik from GitHub
-To keep Quik up to date and make use of the latest features, you will need to manually and periodically check the releases page here on GitHub, and if a new version is available, install it using the above steps. 
-
-4. Once the switch is flipped (or immediately upon opening the file) you will be presented with a system dialog asking if you wish to install Quik. Tap on 'Yes' or 'Install', whichever is present. Quik should now install, and will shortly be ready for your first run of the app.
-
-
-
+To keep Quik up to date and make use of the latest features, you will need to manually and periodically check the releases page here on GitHub, and if a new version is available, install it using the above steps.  
+For this reason, we reccomend using an application like [Obtanium](https://github.com/ImranR98/Obtainium) to automatically check for and install updates to Quik.  
+[[Installing Quik from Obtanium|Installation-from-Obtanium]]
