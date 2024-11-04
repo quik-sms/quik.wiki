@@ -2,6 +2,7 @@
 ### Installation
 - [[From GitHub|Installation-from-Github]]
 - Using Obtanium
+- Initial Setup
 ### Usage
 Messages
 - Sending & Receiving
