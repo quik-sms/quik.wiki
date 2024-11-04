@@ -1,0 +1,36 @@
+# Basics
+### Installation
+- From GitHub
+- Using Obtanium
+### Usage
+Messages
+- Sending & Receiving
+- Attachments
+
+# Advanced
+Messages
+- Pinning Conversations
+- Scheduling Messages
+- Archived Messages
+- Multiple Recipients
+
+Side Menu
+- Blocked Senders
+- Message History Backups
+- Inviting Friends
+
+Settings
+- Appearance
+- General
+# Miscellaneous
+FAQ
+
+Troubleshooting
+- Common
+- Issues
+- Go
+- Here
+
+Development
+- Planned Features
+- Contribution
