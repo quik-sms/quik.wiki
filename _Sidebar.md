@@ -1,8 +1,8 @@
 # Basics
 ### Installation
 - [[From GitHub|Installation-from-Github]]
-- Using Obtanium
-- Initial Setup
+- [[Using Obtanium|Installation-from-Obtanium]]
+- [[Initial Setup|Initial-Setup]]
 ### Usage
 Messages
 - Sending & Receiving
