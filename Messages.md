@@ -4,3 +4,5 @@ When opening Quik, you are taken to a list of conversations, organized by which 
 You can also pin messages to the top of the list. To do so, long-press on the conversation you wish to pin, tap the ellipsis menu at the top right, and tap "Pin to top".  
 
 ### Viewing and Sending Messages
+To view a particular conversation, tap on it. The conversation will open and display all message sent to and received from the recipient(s).  
+To send a message, tap on the text box at the bottom of the screen. Your keyboard should appear, allowing you to type your desired message.
