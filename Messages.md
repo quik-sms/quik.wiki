@@ -5,4 +5,6 @@ You can also pin messages to the top of the list. To do so, long-press on the co
 
 ### Viewing and Sending Messages
 To view a particular conversation, tap on it. The conversation will open and display all message sent to and received from the recipient(s).  
-To send a message, tap on the text box at the bottom of the screen. Your keyboard should appear, allowing you to type your desired message.
+To send a message, tap on the text box at the bottom of the screen. Your keyboard should appear, allowing you to type your desired message. When you are satisfied with your message, press the send button on the right side of the text box.  
+Your message will be sent to the recipient(s) of the conversation you are currently viewing.  
+Please note: Sometimes, SMS messages can fail to be sent, for example, when you do not have cellular service. When this happens, Quik will notify you, and allow you to attempt to send the message again.
