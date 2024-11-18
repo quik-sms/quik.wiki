@@ -1,0 +1,6 @@
+### Conversations List
+In Quik, messages are organized into conversations, based on to whom the messages are sent.  
+When opening Quik, you are taken to a list of conversations, organized by which conversation has had the most recent activity.  
+You can also pin messages to the top of the list. To do so, long-press on the conversation you wish to pin, tap the ellipsis menu at the top right, and tap "Pin to top".  
+
+### Viewing and Sending Messages
