@@ -8,7 +8,7 @@
 - [[Conversation List|Messages#Conversation-List]]
   - [[Pinning Conversations|Messages#Pinning-Conversations]]
 -  [[Viewing & Sending|Messages#Viewing-and-Sending-Messages]]
-- Attachments
+- [[Attachments|Messages#Attach-Files-to-a-Message]]
 
 # Advanced
 Messages
