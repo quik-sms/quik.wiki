@@ -5,7 +5,7 @@
 - [[Initial Setup|Initial-Setup]]
 ### Usage
 [[Messages|Messages]]
-- Sending & Receiving
+-  [[Viewing & Sending|Messages#Viewing-and-Sending-Messages]]
 - Attachments
 
 # Advanced
