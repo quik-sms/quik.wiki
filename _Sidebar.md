@@ -4,7 +4,7 @@
 - [[Using Obtanium|Installation-from-Obtanium]]
 - [[Initial Setup|Initial-Setup]]
 ### Usage
-Messages
+[[Messages|Messages]]
 - Sending & Receiving
 - Attachments
 
