@@ -1,10 +1,10 @@
-### Conversations List
+## Conversations List
 In Quik, messages are organized into conversations, based on to whom the messages are sent.  
 When opening Quik, you are taken to a list of conversations, organized by which conversation has had the most recent activity.  
-## Pinning Messages
+### Pinning Messages
 You can also pin messages to the top of the list. To do so, long-press on the conversation you wish to pin, tap the ellipsis menu at the top right, and tap "Pin to top".  
 
-### Viewing and Sending Messages
+## Viewing and Sending Messages
 To view a particular conversation, tap on it. The conversation will open and display all message sent to and received from the recipient(s).  
 To send a message, tap on the text box at the bottom of the screen. Your keyboard should appear, allowing you to type your desired message. When you are satisfied with your message, press the send button on the right side of the text box.  
 Your message will be sent to the recipient(s) of the conversation you are currently viewing.  
