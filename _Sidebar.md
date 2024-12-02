@@ -5,12 +5,13 @@
 - [[Initial Setup|Initial-Setup]]
 ### Usage
 [[Messages|Messages]]
+- [[Conversation List|Messages#Conversation-List]]
+  - [[Pinning Conversations|Messages#Pinning-Conversations]]
 -  [[Viewing & Sending|Messages#Viewing-and-Sending-Messages]]
 - Attachments
 
 # Advanced
 Messages
-- Pinning Conversations
 - Scheduling Messages
 - Archived Messages
 - Multiple Recipients
