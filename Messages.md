@@ -11,3 +11,4 @@ To send a message, tap on the text box at the bottom of the screen. Your keyboar
 Your message will be sent to the recipient(s) of the conversation you are currently viewing.  
 **Please note:** Sometimes, SMS messages can fail to be sent, for example, when you do not have cellular service. When this happens, Quik will notify you, and allow you to attempt to send the message again.
 ### Attaching Files to a Message
+Quik can use MMS to allow you to attach a digital contact, a photo saved to your phone, or a photo taken specifically for the message. 
