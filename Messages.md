@@ -12,3 +12,4 @@ Your message will be sent to the recipient(s) of the conversation you are curren
 **Please note:** Sometimes, SMS messages can fail to be sent, for example, when you do not have cellular service. When this happens, Quik will notify you, and allow you to attempt to send the message again.
 ### Attaching Files to a Message
 Quik can use MMS to allow you to attach a digital contact, a photo saved to your phone, or a photo taken specifically for the message. 
+To add an attachment, tap the `+` icon at the left hand side of the text box, and select either `Attach a contact`, `Attach a photo`, or `Take a photo`.
