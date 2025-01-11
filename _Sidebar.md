@@ -13,7 +13,7 @@
 # Advanced
 [[Messages|Messages]]
 - [[Scheduling Messages|Messages#Scheduling-Messages]]
-- Archived Messages
+- [[Archived Conversations|Messages#Archived-Conversations]]
 - Multiple Recipients
 
 Side Menu
