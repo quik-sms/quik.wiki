@@ -11,8 +11,8 @@
 - [[Attachments|Messages#Attach-Files-to-a-Message]]
 
 # Advanced
-Messages
-- Scheduling Messages
+[[Messages|Messages]]
+- [[Scheduling Messages|Messages#Scheduling-Messages]]
 - Archived Messages
 - Multiple Recipients
 
