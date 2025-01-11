@@ -16,6 +16,15 @@ To add an attachment, tap the `+` icon at the left hand side of the text box, an
 ## Scheduling Messages
 In Quik there is a feature to schedule a message to be sent a later date.
 ### Scheduling a Message
-To schedule a message click on the `+` icon to the left of the text field. Click on `Schedule Message` and then select the date and time for the message to send. Then click on the send button.
+To schedule a message tap on the `+` icon to the left of the text field. Tap `Schedule Message` and then select the date and time for the message to send. Then tap the send button.
 ### Viewing Scheduled Messages
-To view your scheduled messages click on the menu button in the top left corner, and then click on `Scheduled`. There will be a list of your scheduled messages.
+To view your scheduled messages tap on the menu icon in the top left corner, and then tap on `Scheduled`. There will be a list of your scheduled messages.
+## Archiving Conversations
+Archiving conversations is a feature that allows you to remove a conversation from the main list on the home page. When a conversation is archived it will only remove the conversation from the main list. If the archived conversation receives a message, you will receive a notification and the conversation will reappear in the main list.
+### Archiving a Conversation
+To archive a conversation you have a few options:
+* Hold down on conversation on the main page. This will bring up a menu in the right of the screen. Tap the folder icon to archive the conversation.
+* In the conversation page, tap the ellipsis menu and tap `Archive`.
+* You can also configure the swipe action to archive the conversation when you swipe to either the right or left.
+### Viewing the Archived Conversations
+Tap on the side menu icon in the top left, and click on `Archived`. From this page you can hold down the conversation in the list and tap on the folder icon to move the conversation back to the main page.
