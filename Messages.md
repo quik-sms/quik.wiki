@@ -28,3 +28,7 @@ To archive a conversation you have a few options:
 * You can also configure the swipe action to archive the conversation when you swipe to either the right or left.
 ### Viewing the Archived Conversations
 Tap on the side menu icon in the top left, and click on `Archived`. From this page you can hold down the conversation in the list and tap on the folder icon to move the conversation back to the main page.
+## Sending to Multiple Recipients
+In Quik there is the option to send to multiple recipients either through a group text or to each recipient individually.  
+To do so, tap the `+` icon in the bottom right corner of the screen and select the first recipient within the contact list. Then tap the `Add Person` icon in the top right of the screen and select the next recipient. Continue this same process until you have selected all the recipients.  
+At this point, you can send your message. If you would not like the message to be sent as a group text but rather to each individual contact, tap the `Send as group message` toggle at the top of the screen.
