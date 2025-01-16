@@ -14,7 +14,7 @@
 [[Messages|Messages]]
 - [[Scheduling Messages|Messages#Scheduling-Messages]]
 - [[Archived Conversations|Messages#Archived-Conversations]]
-- Multiple Recipients
+- [[Multiple Recipients|Messages#Multiple-Recipients]]
 - Sort Messages
 
 Side Menu
