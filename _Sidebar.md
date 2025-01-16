@@ -17,7 +17,7 @@
 - [[Multiple Recipients|Messages#Multiple-Recipients]]
 - Sort Messages
 
-Side Menu
+[[Side Menu|Side-Menu]]
 - Blocked Senders
 - Message History Backups
 - Inviting Friends
