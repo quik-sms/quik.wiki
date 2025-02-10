@@ -18,8 +18,8 @@
 - [[Sort Messages|Messages#Sorting-Messages]]
 
 [[Side Menu|Side-Menu]]
-- Blocked Senders
-- Message History Backups
+- [[Blocked Senders|Side-Menu#Blocked-Senders]]
+- [[Message History Backups|Side-Menu#Message-History-Backups]]
 - Inviting Friends
 
 [[Settings|Settings]]
