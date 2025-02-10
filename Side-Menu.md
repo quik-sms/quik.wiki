@@ -1,4 +1,3 @@
-# Side Menu
 **This page is still under construction.**
 ## Blocked Senders
 In Quik there is the option to block phone numbers from sending you text messages. This is available through the side menu. Tap on the `Blocking` tab to enter the Blocking menu.
@@ -13,3 +12,9 @@ To remove a blocked number navigate to the Blocked Numbers tab and tap the `X` i
 ### Viewing Blocked Messages
 To view blocked messages navigate to the Blocking Menu and tap `Blocked Messages`. Tap on the conversation.  
 There is also a more advanced feature to drop the blocked messages. This means that a message sent from the blocked numbers will never reach your inbox. To enable this tap the toggle in the Blocking Menu.
+## Message History Backups
+In Quik, there is the option to back up all the SMS messages in your messaging database, and then restore from a backup.
+### Back Up Messages
+To back up your messages, open up the side menu, and tap `Backup and Restore`. From here you need, to set up a backup location. To set a backup location tap on `Backup Location` and choose a folder in your files app. To then backup your messages, tap `Backup now`.
+### Restoring Backups
+To restore backups, navigate to the backup and restore menu, and then tap `Restore`. Tap on the file you would like to restore, and Quik will restore your messages. **Note: Quik can also restore backups made from QKSMS, if you need to migrate over from that app.**
