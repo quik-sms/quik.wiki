@@ -15,7 +15,7 @@
 - [[Scheduling Messages|Messages#Scheduling-Messages]]
 - [[Archived Conversations|Messages#Archived-Conversations]]
 - [[Multiple Recipients|Messages#Multiple-Recipients]]
-- Sort Messages
+- [[Sort Messages|Messages#Sorting-Messages]]
 
 [[Side Menu|Side-Menu]]
 - Blocked Senders
