@@ -32,3 +32,7 @@ Tap on the side menu icon in the top left, and click on `Archived`. From this pa
 In Quik there is the option to send to multiple recipients either through a group text or to each recipient individually.  
 To do so, tap the `+` icon in the bottom right corner of the screen and select the first recipient within the contact list. Then tap the `Add Person` icon in the top right of the screen and select the next recipient. Continue this same process until you have selected all the recipients.  
 At this point, you can send your message. If you would not like the message to be sent as a group text but rather to each individual contact, tap the `Send as group message` toggle at the top of the screen.
+## Sorting Messages
+To sort messages there are two options in Quik:
+1) By date received or sent. This is the default configuration.
+2) Unread on the top. This setting makes all unread messages float at the top of the conversation list. To enable it, go to settings, and scroll down to `Unread at the top`, and then tap the toggle.
