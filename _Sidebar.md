@@ -22,7 +22,7 @@
 - Message History Backups
 - Inviting Friends
 
-Settings
+[[Settings|Settings]]
 - Appearance
 - General
 # Miscellaneous
