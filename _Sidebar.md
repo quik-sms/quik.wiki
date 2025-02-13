@@ -7,6 +7,7 @@
 [[Messages|Messages]]
 - [[Conversation List|Messages#Conversation-List]]
   - [[Pinning Conversations|Messages#Pinning-Conversations]]
+  - [[Renaming Conversations|Messages#Renaming-Conversations]] 
 -  [[Viewing & Sending|Messages#Viewing-and-Sending-Messages]]
 - [[Attachments|Messages#Attach-Files-to-a-Message]]
 
