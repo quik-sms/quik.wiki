@@ -27,11 +27,12 @@
 - Appearance
 - General
 # Miscellaneous
-FAQ
-
-Troubleshooting
-- Common
+[[FAQ|Frequently-Asked-Questions]]
+- [[Troubleshooting|Frequently-Asked-Questions#Troubleshooting]]
+- [[Common|Frequently-Asked-Questions#Common]]
 - Issues
+- Planned Features
+- Miscellaneous
 - Go
 - Here
 
