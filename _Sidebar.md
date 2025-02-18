@@ -21,7 +21,7 @@
 [[Side Menu|Side-Menu]]
 - [[Blocked Senders|Side-Menu#Blocked-Senders]]
 - [[Message History Backups|Side-Menu#Message-History-Backups]]
-- Inviting Friends
+- [[Inviting Friends|Side-Menu#Inviting-Friends]]
 
 [[Settings|Settings]]
 - Appearance
