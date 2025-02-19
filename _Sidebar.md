@@ -37,5 +37,5 @@
 - Here
 
 Development
-- Planned Features
-- Contribution
+- [[Planned Features|Development#Planned-Features]]
+- [[Contribution|Development#Contributing]]
