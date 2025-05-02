@@ -18,6 +18,8 @@
 - [[Multiple Recipients|Messages#Multiple-Recipients]]
 - [[Sort Messages|Messages#Sorting-Messages]]
 
+Voice Actions
+
 [[Side Menu|Side-Menu]]
 - [[Blocked Senders|Side-Menu#Blocked-Senders]]
 - [[Message History Backups|Side-Menu#Message-History-Backups]]
@@ -26,15 +28,11 @@
 [[Settings|Settings]]
 - Appearance
 - General
+
 # Miscellaneous
 [[FAQ|Frequently-Asked-Questions]]
 - [[Troubleshooting|Frequently-Asked-Questions#Troubleshooting]]
 - [[Common|Frequently-Asked-Questions#Common]]
-- Issues
-- Planned Features
-- Miscellaneous
-- Go
-- Here
 
 Development
 - [[Planned Features|Development#Planned-Features]]
