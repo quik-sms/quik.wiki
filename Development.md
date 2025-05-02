@@ -1,4 +1,11 @@
 ## Planned Features
+Any of these are up for grabs. :)
+* Emoji Reactions
+* Integrated GIF functionality
+* Desktop/Web messaging
+* MMS and Scheduled Backups
+* Encrypted Messages
+
 ## Contributing
 Contributions are greatly appreciated! There are many ways to contribute to this repository:
 * [Submit Issues](#submit-issues)
