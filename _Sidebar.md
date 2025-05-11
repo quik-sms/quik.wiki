@@ -18,7 +18,7 @@
 - [[Multiple Recipients|Messages#Multiple-Recipients]]
 - [[Sort Messages|Messages#Sorting-Messages]]
 
-Voice Actions
+[[Voice Actions|Voice-Actions]]
 
 [[Side Menu|Side-Menu]]
 - [[Blocked Senders|Side-Menu#Blocked-Senders]]
@@ -34,6 +34,6 @@ Voice Actions
 - [[Troubleshooting|Frequently-Asked-Questions#Troubleshooting]]
 - [[Common|Frequently-Asked-Questions#Common]]
 
-Development
+[[Development|Development]]
 - [[Planned Features|Development#Planned-Features]]
 - [[Contribution|Development#Contributing]]
