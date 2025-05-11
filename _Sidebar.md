@@ -26,8 +26,8 @@
 - [[Inviting Friends|Side-Menu#Inviting-Friends]]
 
 [[Settings|Settings]]
-- Appearance
-- General
+- [[Appearance|Settings#Appearance]]
+- [[General|Settings#General]]
 
 # Miscellaneous
 [[FAQ|Frequently-Asked-Questions]]
