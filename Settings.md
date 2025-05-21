@@ -1,9 +1,9 @@
 ## Appearance
 Here you can customize the look of QUIK, by:
-* adjusting the theme
-* customizing night mode 
-* changing the font size
-* randomizing contact colors
+* Adjusting the theme
+* Customizing night mode 
+* Changing the font size
+* Randomizing contact colors
 
 Additionally, you can enable the `Show the Speech to Text button`, which adds a floating button to the conversation list for launching an external Speech-to-Text service, allowing hands-free message composition.
 ## General
