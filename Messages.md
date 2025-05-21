@@ -16,7 +16,7 @@ Your message will be sent to the recipient(s) of the conversation you are curren
 Quik can use MMS to allow you to attach a digital contact, a photo saved to your phone, or a photo taken specifically for the message. 
 To add an attachment, tap the `+` icon at the left hand side of the text box, and select either `Attach a contact`, `Attach a photo`, `Attach any file` or `Take a photo`.
 ## Scheduling Messages
-In Quik there is a feature to schedule a message to be sent a later date.
+In QUIK you have the feature of scheduling a message to be sent a later date.
 ### Scheduling a Message
 To schedule a message tap on the `+` icon to the left of the text field. Tap `Schedule Message` and then select the date and time for the message to send. Then tap the send button.
 ### Viewing Scheduled Messages
@@ -31,10 +31,10 @@ To archive a conversation you have a few options:
 ### Viewing the Archived Conversations
 Tap on the side menu icon in the top left, and click on `Archived`. From this page you can hold down the conversation in the list and tap on the folder icon to move the conversation back to the main page.
 ## Sending to Multiple Recipients
-In Quik there is the option to send to multiple recipients either through a group text or to each recipient individually.  
+In QUIK there is the option to send to multiple recipients either through a group text or to each recipient individually.  
 To do so, tap the `+` icon in the bottom right corner of the screen and select the first recipient within the contact list. Then tap the `Add Person` icon in the top right of the screen and select the next recipient. Continue this same process until you have selected all the recipients.  
 At this point, you can send your message. If you would not like the message to be sent as a group text but rather to each individual contact, tap the `Send as group message` toggle at the top of the screen.
 ## Sorting Messages
-To sort messages there are two options in Quik:
+To sort messages there are two options in QUIK:
 1) By date received or sent. This is the default configuration.
 2) Unread on the top. This setting makes all unread messages float at the top of the conversation list. To enable it, go to settings, and scroll down to `Unread at the top`, and then tap the toggle.
