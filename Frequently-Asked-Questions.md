@@ -1,4 +1,3 @@
-**This page is currently under construction**
 # FAQ
 ## Troubleshooting
 * *The app is extremely buggy, and/or is receiving messages sporadically?* First, please disable all battery optimizations, enforced by your OS. This will generally solve the problem. If it doesn't, please report an issue. For more information, see [Don't Kill My App](https://dontkillmyapp.com/).
