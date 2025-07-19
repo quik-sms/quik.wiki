@@ -19,7 +19,7 @@ If you see this, tap the settings link in the dialog to be taken to the settings
 
 You will need to allow restricted settings. To do so, navigate to the system settings page for QUIK, tap the 3 dots in the top right of the screen, and tap `Enable Restricted Settings`. Enter your password, or use the screen lock, and then proceed with Initial Setup.
 
-~Continue to Initial Setup~ Under construction, please check back soon!
+Continue to Initial Setup
 ## Updating QUIK from GitHub
 To keep QUIK up to date and make use of the latest features, you will need to manually and periodically check the releases page here on GitHub, and if a new version is available, install it using the above steps.  
 For this reason, we recommend using an application like [Obtanium](https://github.com/ImranR98/Obtainium) to automatically check for and install updates to QUIK.  
