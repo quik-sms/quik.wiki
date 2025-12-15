@@ -13,3 +13,4 @@
     This is planned, and should be implemented soon.
 * *How can I send text messages using a computer, or another device?* Currently, we recommend using KDE connect. It is also planned to develop some sort of web/desktop application. However, this is a massive undertaking, and will take time.
 * *What is the roadmap for this project?* Please see [planned features](https://github.com/octoshrimpy/quik/wiki/Development#Planned-Features) and all [issues](https://github.com/octoshrimpy/quik/labels/enhancement) with the enhancement label.
+* *Why do I have a persistent notification saying `Receiving messages?* Since QUIK version 4.3.2, a dedicated [worker](https://developer.android.com/reference/androidx/work/Worker) is created in order to receive messages. Unfortunately, on Android 12 and older, a persistent notification is required to keep this worker running in the foreground, which prevents the system from killing the service and dropping messages.
