@@ -7,7 +7,7 @@ First, please disable all battery optimizations, enforced by your OS. This will 
 This is most likely a compatibility issue with Google Messages and is related to RCS.
 
 ### How do I collect logs?
-Occasionally, when solving an issue, the developers will ask for logs of the issue. These can be collected in multiple ways. On Graphene OS, after the issue has been reproduced, head to the app settings page, and tap Collect App Logs. On other versions of Android, you can use adb with this command: `adb shell logcat --pid=$(pidof -s dev.octoshrimpy.quik)`
+Occasionally, when solving an issue, the developers will ask for logs of the issue. These can be collected in multiple ways. On Graphene OS, after the issue has been reproduced, head to the app settings page, and tap Collect App Logs. On other versions of Android, you can use adb with this command: `adb shell logcat | grep dev.octoshrimpy.quik`
 
 ### Why are all my outgoing images/GIF's/videos low resolution?
 This is most likely caused by the `Auto-compress MMS image attachments` setting. We recommend trying different amounts of image compression to see if this solves the problem. If this doesn't work, please open an issue.
