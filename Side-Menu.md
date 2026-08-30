@@ -1,8 +1,12 @@
 # Side Menu
-## Blocked Senders
-In Quik there is the option to block phone numbers from sending you text messages. This is available through the side menu. Tap on the `Blocking` tab to enter the Blocking menu.
+## Blocked Messages
+In QUIK there is the option to block phone numbers from sending you text messages. This is available through the side menu. Tap on the `Blocking` tab to enter the Blocking menu.
 ### Choosing Blocking Manager
-In the blocking menu, there is an option to choose which blocking manager you would like to use. Here you have the option to choose either Quik (Default) or other third party apps. Select the one you wish to use by tapping on it.
+In the blocking menu, there is an option to choose which blocking manager you would like to use. Here you have the option to choose either QUIK (Default) or other third party apps. Select the one you wish to use by tapping on it.
+### Message Content Filter
+If you are using the QUIK blocking manager, you have the option to block messages based on content.
+- With **Regular expression** off, the text is a whole word or phrase and may appear anywhere in the message.
+- With **Regular expression** on, the pattern is a standard Java regex and must match the **entire** message. `.*foobar.*` and `\bfoobar\b` will only succeed when that is the whole body; to match a substring that may include newlines use `[\s\S]*foobar[\s\S]*`.
 ### Adding and Removing Blocked Numbers
 To add blocked numbers you have a few options.
 - Tap on the `Blocked Numbers` setting within the Blocking Menu. Then tap on the `+` icon in the bottom right corner of the screen. From here you can input the phone number you wish to block.
