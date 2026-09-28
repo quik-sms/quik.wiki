@@ -30,3 +30,4 @@ Please see [planned features](https://github.com/octoshrimpy/quik/wiki/Developme
 
 ### Why do I have a persistent notification saying `Receiving messages?
 Since QUIK version 4.3.2, a dedicated [worker](https://developer.android.com/reference/androidx/work/Worker) was created in order to receive messages. Unfortunately, on Android 12 and older, a persistent notification is required to keep this worker running in the foreground, which prevents the system from killing the service and dropping messages.
+You can safely hide this notification by going to QUIK's notification settings in Android settings and disabling the "Message receiving worker notification" channel.
